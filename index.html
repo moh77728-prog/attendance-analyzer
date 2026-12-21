@@ -96,6 +96,53 @@ tr.exd td{opacity:.45}
 .btn.pri{background:var(--acc);color:#fff;padding:9px 26px;font-size:15px}
 header.top .sub#saveSt{font-size:12px;opacity:.85}
 
+
+.strip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px;font-size:13.5px}
+.strip .sp{flex:1}
+.chipi{background:#eef5f1;border-radius:999px;padding:3px 12px;color:#244}
+.gear{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:7px 15px;font-weight:700}
+#ov{position:fixed;inset:0;background:rgba(15,23,32,.42);z-index:40}
+#ov[hidden]{display:none}
+#drawer{position:fixed;top:0;bottom:0;right:0;width:min(450px,100vw);background:#fff;z-index:41;overflow:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3);padding:16px 18px 30px;transform:translateX(105%);transition:transform .2s}
+#drawer.open{transform:none}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center}
+#drawer .dh h2{margin:0;font-size:21px;color:var(--acc2)}
+#drawer .x{background:none;border:0;font-size:20px;color:var(--mut)}
+details.sec{border:1px solid var(--line);border-radius:12px;margin-top:12px;overflow:hidden}
+details.sec>summary{background:#eef5f1;padding:9px 14px;font-weight:700;cursor:pointer}
+.sb{padding:10px 14px}
+.r2{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+.r2 input[type=text],.r2 input:not([type]){width:230px;max-width:60%}
+.wf{display:inline-flex;align-items:center;gap:4px}
+.wf input{width:62px}
+#wTotal{font-weight:700}
+#wTotal.bad{color:var(--bad)}
+textarea.ta{width:100%;min-height:90px;font:inherit;border:1px solid #c9d2db;border-radius:8px;padding:6px 8px;margin-top:4px}
+#setup{position:fixed;inset:0;background:rgba(15,23,32,.58);display:flex;align-items:center;justify-content:center;z-index:60;padding:12px}
+#setup[hidden]{display:none}
+.sbox{background:#fff;border-radius:16px;width:min(660px,96vw);max-height:94vh;overflow:auto;padding:24px 28px}
+.sbox h2{margin:0 0 4px;font-size:23px;color:var(--acc2)}
+.q1{margin-top:16px}.q1 label{display:block;font-weight:700;font-size:16px}.q1 small{display:block;color:var(--mut);margin:2px 0 7px}
+.q1 input[type=time]{font-size:26px;font-weight:800;color:var(--acc2);border:2px solid var(--acc);border-radius:12px;padding:6px 14px;direction:ltr}
+.exb{background:#eef5f1;border-radius:10px;padding:10px 14px;margin-top:16px;font-size:14px;line-height:1.9}
+.g3{display:grid;grid-template-columns:1fr 1.4fr 1.4fr;gap:10px;margin-top:8px}
+.g3 label{font-size:13px;color:var(--mut);display:block}
+.g3 input{width:100%;margin-top:3px;font-size:15px;padding:7px 10px}
+.sbf{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+#greet{font-size:14px;opacity:1;font-weight:600;color:#e9f6ef}
+input.tm{font:inherit;width:126px;padding:2px 5px;border:1px solid #c9d2db;border-radius:6px;direction:ltr}
+input.tm.ed{background:#fff7d6;border-color:#d9a400}
+.tag.edt{background:#fff3cd;color:#7a5200}
+.star{background:linear-gradient(135deg,#fff8e1,#fff);border:1px solid #f0dca0;border-radius:14px;padding:14px;display:flex;gap:14px;align-items:flex-start;margin-bottom:12px;flex-wrap:wrap}
+.medal{width:54px;height:54px;border-radius:50%;background:#f0c24a;display:grid;place-items:center;font-size:26px;color:#fff;font-weight:800;flex:none}
+.crit{display:grid;grid-template-columns:150px 1fr 48px;gap:4px 10px;align-items:center;font-size:13px;min-width:300px;flex:1}
+.kpi.hero{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#e6f4f2,#fff);grid-column:span 2}
+.kpi.hero svg{flex:none}
+.kpi.hero b{font-size:20px}
+.legend{display:flex;flex-direction:column;gap:7px;font-size:13.5px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-left:7px;vertical-align:-1px}
+.dn{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+
 /* ===== التصدير إلى PDF ===== */
 @page{size:A4;margin:10mm}
 #printRoot{position:absolute;left:-10000px;top:0;width:190mm;background:#fff;color:#111;font-size:12px}
@@ -132,9 +179,18 @@ header.top .sub#saveSt{font-size:12px;opacity:.85}
 #printRoot .rl{grid-template-columns:120px 1fr 80px;padding:3px 0;font-size:11.5px}
 #printRoot .chart svg{max-height:52mm}
 #printRoot a{color:inherit;text-decoration:none}
+#printRoot .sig{margin-top:22px;display:flex;justify-content:flex-start}
+#printRoot .sgb{text-align:center;min-width:62mm;line-height:1.8;font-size:12.5px}
+#printRoot .sgb b{display:block;font-size:14px}
+#printRoot .sgl{border-top:1px solid #333;margin-top:15mm;padding-top:2px;font-size:11px}
+#printRoot .star{padding:8px 10px;margin-bottom:6px}
+#printRoot .medal{width:34px;height:34px;font-size:17px}
+#printRoot .crit{font-size:11px;min-width:0}
+#printRoot .legend{font-size:11px}
+#printRoot .kpi.hero b{font-size:14px}
 @media print{
   body{background:#fff}
-  header.top,.wrap,footer,#review{display:none!important}
+  header.top,.wrap,footer,#review,#drawer,#ov,#setup{display:none!important}
   #printRoot{position:static;left:auto;width:auto}
 }
 
@@ -142,9 +198,10 @@ header.top .sub#saveSt{font-size:12px;opacity:.85}
 </head>
 <body>
 <header class="top">
-  <div><h1>تحليل حضور وانصراف الموظفين</h1><div class="sub" id="fileInfo">استورد ملف PDF الصادر من نظام الحضور</div><div class="sub" id="saveSt"></div></div>
+  <div><h1>تحليل حضور وانصراف الموظفين</h1><div class="sub" id="greet" hidden></div><div class="sub" id="fileInfo">استورد ملف PDF الصادر من نظام الحضور</div><div class="sub" id="saveSt"></div></div>
   <div class="sp"></div>
   <button class="btn" id="pdfAll" hidden>تصدير PDF — كل التبويبات</button>
+  <button class="btn ghost" id="btnOrg" hidden>تعديل بياناتي ✎</button>
   <button class="btn ghost" id="btnBackup">حفظ نسخة احتياطية</button>
   <button class="btn ghost" id="btnRestore">استعادة نسخة</button>
   <input type="file" id="restoreFile" accept=".json,application/json" hidden>
@@ -164,50 +221,61 @@ header.top .sub#saveSt{font-size:12px;opacity:.85}
   </div>
 
   <div id="app" hidden>
-    <div class="panel settings" id="settings">
-      <fieldset>
-        <legend>وقت الدوام</legend>
-        <div class="row">
-          <label><input type="radio" name="mode" value="open"> مفتوح</label>
-          <label><input type="radio" name="mode" value="fixed" checked> محدد</label>
-        </div>
-        <div class="row" style="margin-top:6px">
-          <label>من <input type="time" id="tStart" value="07:10"></label>
-          <label>إلى <input type="time" id="tEnd" value="13:00"></label>
-        </div>
-        <div class="hint">الانصراف قبل نهاية الدوام يُعدّ خروجًا مبكرًا. في الوضع المفتوح لا يُحسب خروج مبكر.</div>
-        <label class="row" style="margin-top:4px"><input type="checkbox" id="clamp"> احتساب المكوث ضمن وقت الدوام فقط</label>
-      </fieldset>
-      <fieldset>
-        <legend>وقت التأخر</legend>
-        <div class="row"><label>بعد الساعة <input type="time" id="tLate" value="07:10"></label></div>
-        <div class="hint">من يحضر بعد هذا الوقت (بالدقيقة) يُعدّ متأخرًا. يتبع بداية الدوام ما لم تعدّله بنفسك.</div>
-      </fieldset>
-      <fieldset>
-        <legend>الفترة</legend>
-        <div class="row"><label>من <input type="date" id="dFrom"></label><label>إلى <input type="date" id="dTo"></label></div>
-        <div class="row" style="margin-top:6px"><label>الحد الأدنى للأيام في الترتيب <input type="number" id="minDays" min="1" value="5"></label></div>
-        <div class="row" style="margin-top:6px"><label>تجاهل وقت حضور بعد <input type="time" id="tMaxIn" value="11:00"></label></div>
-        <div class="hint">أي «حضور» بعد هذه الساعة يُعدّ خطأ تسجيل ولا يدخل في المتوسطات.</div>
-      </fieldset>
-      <fieldset>
-        <legend>عرض القوائم</legend>
-        <div class="row">
-          <label>عدد النتائج <select id="topN"><option value="10">10</option><option value="20" selected>20</option><option value="50">50</option><option value="0">الكل</option></select></label>
-          <input type="search" id="q" placeholder="بحث بالاسم">
-        </div>
-      </fieldset>
-      <fieldset style="grid-column:1/-1">
-        <legend>فئات الوظائف المشمولة (الحراس مستبعدون افتراضيًا)</legend>
-        <div class="chips" id="cats"></div>
-      </fieldset>
-    </div>
-
+    <div class="strip" id="strip"><button class="gear" id="btnSettings">⚙ إعدادات المؤسسة</button><span id="chips"></span><span class="sp"></span><input type="search" id="q" placeholder="بحث بالاسم"></div>
     <nav class="tabs" id="tabs"></nav>
     <div id="view"></div>
   </div>
 </div>
 <footer>برمجة وتطوير — محمد سالم البوسعدي — أخصائي أنظمة مدرسية</footer>
+
+<div id="ov" hidden></div>
+<aside id="drawer" aria-hidden="true">
+  <div class="dh"><h2>إعدادات المؤسسة</h2><button class="x" id="drClose" title="إغلاق">✕</button></div>
+  <div id="settings">
+    <details class="sec" open id="sec-time"><summary>وقت الدوام</summary><div class="sb">
+      <div class="r2"><span>التأخر بعد الساعة</span><input type="time" id="tLate" value="07:10"></div>
+      <div class="r2"><span>الانصراف المبكر قبل الساعة</span><input type="time" id="tEnd" value="13:00"></div>
+      <label class="r2"><span>احتساب المكوث ضمن وقت الدوام فقط</span><input type="checkbox" id="clamp"></label>
+      <div class="hint">من يحضر بعد وقت التأخر يُحتسب متأخرًا بمقدار ما فاته، ومن ينصرف قبل الوقت الثاني يُحتسب خارجًا مبكرًا. مجموعهما «ساعات النقص».</div>
+    </div></details>
+    <details class="sec" open id="sec-period"><summary>الفترة والأيام</summary><div class="sb">
+      <div class="r2"><span>من</span><input type="date" id="dFrom"></div>
+      <div class="r2"><span>إلى</span><input type="date" id="dTo"></div>
+      <div class="r2"><span>الحد الأدنى لبصمات المدرسة في اليوم</span><input type="number" id="minPunch" min="0" value="4"></div>
+      <div class="hint">اليوم الذي تقل بصماته (حضور وانصراف لكل المشمولين) عن هذا العدد لا يُحتسب يوم دوام.</div>
+    </div></details>
+    <details class="sec" open id="sec-filter"><summary>التصفية</summary><div class="sb">
+      <div class="r2"><span>الحد الأدنى للأيام في الترتيب</span><input type="number" id="minDays" min="1" value="5"></div>
+      <div class="hint">أقل عدد من أيام الدوام ليدخل الموظف في الترتيبات والموظف المثالي. من لم يبلغه يبقى في بطاقته وجداول الغياب.</div>
+      <div style="margin-top:8px"><b style="font-size:13px;color:var(--mut)">فئات الوظائف المشمولة (الحراس مستبعدون افتراضيًا)</b><div class="chips" id="cats" style="margin-top:6px"></div></div>
+    </div></details>
+    <details class="sec" id="sec-view"><summary>العرض</summary><div class="sb">
+      <div class="r2"><span>عدد النتائج في القوائم</span><select id="topN"><option value="10">10</option><option value="20" selected>20</option><option value="50">50</option><option value="0">الكل</option></select></div>
+    </div></details>
+    <details class="sec" id="sec-w"><summary>أوزان الموظف المثالي</summary><div class="sb">
+      <div class="r2"><span>الحضور الكامل</span><span class="wf"><input type="number" id="wFull" min="0" max="100" value="30">٪</span></div>
+      <div class="r2"><span>قلة الغياب</span><span class="wf"><input type="number" id="wAbs" min="0" max="100" value="15">٪</span></div>
+      <div class="r2"><span>الحضور المبكر</span><span class="wf"><input type="number" id="wEarly" min="0" max="100" value="20">٪</span></div>
+      <div class="r2"><span>الانصراف المتأخر</span><span class="wf"><input type="number" id="wOut" min="0" max="100" value="15">٪</span></div>
+      <div class="r2"><span>المكوث المناسب</span><span class="wf"><input type="number" id="wStay" min="0" max="100" value="20">٪</span></div>
+      <div class="r2" style="border-top:1px dashed var(--line);padding-top:8px"><span>المجموع</span><span id="wTotal">100٪</span></div>
+      <div class="hint">يُخصم من الدرجة بحسب ساعات النقص. إن لم يكن المجموع 100٪ تُحسب الدرجة نسبةً إلى المجموع.</div>
+    </div></details>
+    <details class="sec" id="sec-org"><summary>بيانات المؤسسة</summary><div class="sb">
+      <div class="r2"><span>المسمى الوظيفي</span><input type="text" id="orgTitle" placeholder="مدير"></div>
+      <div class="r2"><span>اسم المعتمِد</span><input type="text" id="orgName"></div>
+      <div class="r2"><span>اسم المؤسسة</span><input type="text" id="orgOrg"></div>
+      <div class="hint">يظهر الاسم والمسمى في أعلى الأداة، وكتوقيع «يعتمد» في آخر صفحة من كل تقرير مُصدَّر. تُحفظ على جهازك فقط.</div>
+    </div></details>
+    <details class="sec" id="sec-names"><summary>تصحيح الأسماء عند الاستيراد</summary><div class="sb">
+      <div class="hint" style="margin-top:0">كلمات تسقط منها الألف في ملف الـ PDF. اكتب في كل سطر: الخطأ=الصواب</div>
+      <textarea class="ta" id="dictTxt" spellcheck="false"></textarea>
+      <label class="r2"><span>تحويل الألف المقصورة (ى) في آخر الكلمة إلى ياء</span><input type="checkbox" id="yaOn" checked></label>
+      <div class="hint">كلمات مستثناة من هذا التحويل (افصل بينها بمسافة):</div>
+      <textarea class="ta" id="yaTxt" spellcheck="false" style="min-height:60px"></textarea>
+    </div></details>
+  </div>
+</aside>
 
 <div id="review" hidden><div class="rvbox">
   <h2 class="t">مراجعة الموظفين</h2>
@@ -216,6 +284,16 @@ header.top .sub#saveSt{font-size:12px;opacity:.85}
     <button class="btn line" id="rvNone">تحديد من لا بصمة له</button><button class="btn line" id="rvClear">إلغاء التحديد</button></div>
   <div class="tw"><table><thead><tr><th>استثناء</th><th>الاسم</th><th>الرقم الوظيفي</th><th>الوظيفة</th><th>أيام البصمة</th><th>آخر بصمة</th></tr></thead><tbody id="rvBody"></tbody></table></div>
   <div class="rvf"><button class="btn pri" id="rvOk">متابعة</button></div>
+</div></div>
+<div id="setup" hidden><div class="sbox">
+  <h2>قبل أن نبدأ: ضبط وقت الدوام</h2>
+  <p class="sub2" id="setupInfo"></p>
+  <div class="q1"><label for="sLate">بعد أي وقت يُعتبر الموظف متأخرًا عن العمل؟</label><small>من يحضر بعد هذا الوقت يُحتسب متأخرًا بمقدار ما فاته من دقائق وساعات.</small><input type="time" id="sLate" value="07:10"></div>
+  <div class="q1"><label for="sEnd">قبل أي وقت يُعتبر الموظف خرج مبكرًا من العمل؟</label><small>من ينصرف قبل هذا الوقت يُحتسب خارجًا مبكرًا بمقدار ما نقصه.</small><input type="time" id="sEnd" value="13:00"></div>
+  <div class="exb" id="sEx"></div>
+  <h3 style="margin:20px 0 0;font-size:16px">بيانات المعتمِد <span class="hint" style="font-weight:400">(اختيارية — تظهر أعلى الأداة وأسفل التقارير)</span></h3>
+  <div class="g3"><label>المسمى<input type="text" id="oTitle" placeholder="مدير"></label><label>اسم المعتمِد<input type="text" id="oName"></label><label>اسم المؤسسة<input type="text" id="oOrg"></label></div>
+  <div class="sbf"><span class="hint">يمكنك تغييرها لاحقًا من «إعدادات المؤسسة».</span><button class="btn pri" id="setupOk">متابعة ←</button></div>
 </div></div>
 <div id="printRoot" dir="rtl"></div>
 <script>/**
@@ -388,7 +466,7 @@ function build(rows){
   EMP=new Map();REC=new Map();DAYIDX=new Map();EMPSTAT=new Map();
   for(const r of rows){
     if(!r.id||!r.date)continue;
-    let e=EMP.get(r.id);if(!e){e={id:r.id,name:r.name,tc:{},tt:{}};EMP.set(r.id,e);}
+    let e=EMP.get(r.id);if(!e){e={id:r.id,raw:r.name,name:fixNameWords(r.name),tc:{},tt:{}};EMP.set(r.id,e);}
     const c=catOf(r.title);e.tc[c]=(e.tc[c]||0)+1;e.tt[r.title]=(e.tt[r.title]||0)+1;
     const k=r.date+'|'+r.id;let rec=REC.get(k);
     if(!rec){rec={date:r.date,id:r.id,in:null,out:null,reasons:new Set()};REC.set(k,rec);}
@@ -407,15 +485,18 @@ function build(rows){
   DAYS=[...DAYIDX.keys()].sort().map(date=>({date,staff:0,pun:0,auto:false,manual:undefined}));
   recalcDays();
 }
-/* اكتشاف العطل تلقائيًا من الموظفين غير الحراس وغير المستثنين */
+/* اكتشاف العطل تلقائيًا: يوم دوام إذا بصم 30% على الأقل وبلغت بصمات المدرسة الحد الأدنى */
 function recalcDays(){
   for(const d of DAYS){
-    let staff=0,pun=0;
-    for(const rec of DAYIDX.get(d.date)){
-      const e=EMP.get(rec.id);if(e.cat==='حارس'||PERS.excluded[rec.id])continue;
+    let staff=0,pun=0,punches=0;
+    for(const rec0 of DAYIDX.get(d.date)){
+      const e=EMP.get(rec0.id);if(e.cat==='حارس'||PERS.excluded[rec0.id])continue;
+      const rec=effRec(rec0);
       staff++;if(rec.in!=null||rec.out!=null)pun++;
+      punches+=(rec.in!=null?1:0)+(rec.out!=null?1:0);
     }
-    d.staff=staff;d.pun=pun;d.auto=staff>0&&pun>=0.3*staff;
+    d.staff=staff;d.pun=pun;d.punches=punches;
+    d.auto=staff>0&&pun>=0.3*staff&&punches>=(S.minPunch||0);
   }
 }
 const dayOn=(d)=>d.manual!==undefined?d.manual:d.auto;
@@ -425,8 +506,36 @@ const LS={
   get(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}},
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}
 };
-let PERS=Object.assign({excluded:{},seen:{},names:{}},LS.get('att_pers')||{});
-let lateTouched=false;
+const PERS_DEF=()=>({excluded:{},seen:{},names:{},edits:{},dict:null,yaExc:null,yaOn:true});
+let PERS=Object.assign(PERS_DEF(),LS.get('att_pers')||{});
+let ORG=Object.assign({title:'مدير',name:'',org:''},LS.get('att_org')||{});
+function saveOrg(){LS.set('att_org',ORG);renderGreet();}
+function renderGreet(){
+  const g=$('#greet');if(!g)return;
+  const t=[ORG.title,ORG.org].filter(Boolean).join(' ');
+  if(ORG.name){g.hidden=false;g.textContent=`مرحبًا ${ORG.name}${t?' — '+t:''}`;}else g.hidden=true;
+}
+/* تصحيح الأسماء عند الاستيراد: قاموس كلمات + الألف المقصورة في آخر الكلمة */
+const DEF_DICT='طلل=طلال\nالزد=الأزد\nصلح=صالح';
+const DEF_YA='موسى مصطفى يحيى عيسى مرتضى مجتبى زكرى غزى هدى ليلى سلمى منى كبرى صغرى';
+function fixNameWords(n){
+  const dm=new Map();
+  for(const l of (PERS.dict==null?DEF_DICT:PERS.dict).split(/\n+/)){const p=l.split('=');const a=(p[0]||'').trim(),b=(p[1]||'').trim();if(a&&b)dm.set(a,b);}
+  const ex=new Set((PERS.yaExc==null?DEF_YA:PERS.yaExc).split(/\s+/).filter(Boolean)),on=PERS.yaOn!==false;
+  return n.split(' ').map(w=>{
+    if(dm.has(w))return dm.get(w);
+    if(on&&w.length>1&&w.endsWith('ى')&&!ex.has(w))return w.slice(0,-1)+'ي';
+    return w;
+  }).join(' ');
+}
+function refixNames(){for(const e of EMP.values())e.name=fixNameWords(e.raw);}
+/* السجل بعد التعديل اليدوي للحضور/الانصراف */
+function effRec(rec){
+  if(!rec)return rec;
+  const ed=PERS.edits[rec.date+'|'+rec.id];
+  if(!ed)return rec;
+  return {...rec,in:ed.in!==undefined?ed.in:rec.in,out:ed.out!==undefined?ed.out:rec.out,ed};
+}
 const dispName=(e)=>PERS.names[e.id]||e.name;
 function saveStatus(ok){
   const el=$('#saveSt');if(!el)return;
@@ -436,30 +545,31 @@ function saveStatus(ok){
 function savePers(){saveStatus(LS.set('att_pers',PERS));}
 
 /* ============ الحالة والإعدادات ============ */
-const S={tab:'overview',rev:{},emp:null,reason:null,maxIn:'11:00',
-  mode:'fixed',start:'07:10',end:'13:00',late:'07:10',clamp:false,minDays:5,top:20,from:'',to:'',cats:new Set(),catsOff:new Set(['حارس']),q:''};
-let ST=[],AG={},EXPORT={};
+const S={tab:'dash',rev:{},emp:null,reason:null,
+  late:'07:10',start:'07:10',end:'13:00',clamp:false,minDays:5,minPunch:4,top:20,from:'',to:'',cats:new Set(),catsOff:new Set(['حارس']),q:'',
+  w:{full:30,abs:15,early:20,out:15,stay:20}};
+let ST=[],AG={},EXPORT={},PRINTING=false,PRINT_ALL=false;
 
 /* ============ الحساب ============ */
 function compute(){
   const days=DAYS.filter(d=>dayOn(d)&&d.date>=S.from&&d.date<=S.to);
-  const startS=hm2s(S.start),endS=hm2s(S.end),lateMin=Math.floor(hm2s(S.late)/60),endMin=Math.floor((endS||0)/60);
-  const fixed=S.mode==='fixed';const maxInS=hm2s(S.maxIn);
-  ST=[];AG={days,series:[],reasons:new Map(),absNoReason:0,wd:Array.from({length:7},()=>({ins:[],rec:0,abs:0,late:0,arr:0})),
-    extremes:[]};
+  const lateS=hm2s(S.late),startS=lateS,endS=hm2s(S.end);
+  const lateMin=Math.floor(lateS/60),endMin=Math.floor(endS/60);
+  const hLo=Math.floor((lateS-3600)/900),hHi=Math.floor((lateS+7200)/900);
+  ST=[];AG={days,series:[],reasons:new Map(),absNoReason:0,wd:Array.from({length:7},()=>({ins:[],rec:0,abs:0,late:0,arr:0,ok:0})),
+    extremes:[],cat:{ok:0,late:0,early:0,excused:0,unproc:0},hist:new Array(hHi-hLo+1).fill(0),hLo,hHi,insN:0,lateS,endS};
   const emps=[...EMP.values()].filter(e=>S.cats.has(e.cat)&&!PERS.excluded[e.id]);
-  const dayAcc=new Map(days.map(d=>[d.date,{date:d.date,pres:0,tot:0,ins:[]}]));
+  const dayAcc=new Map(days.map(d=>[d.date,{date:d.date,pres:0,tot:0,ok:0,ins:[]}]));
   for(const e of emps){
     const st={id:e.id,name:dispName(e),cat:e.cat,title:e.title,absNoDates:[],days:0,present:0,absEx:0,absNo:0,reasons:{},ins:[],stays:[],
-      lates:0,lateMins:[],early:0,earlyMins:0,noOut:0,noIn:0,recs:[]};
+      lates:0,lateMins:[],lateTotal:0,early:0,earlyMins:0,deficit:0,noOut:0,noIn:0,missDates:[],outN:0,outOver:[],edited:0,recs:[]};
     for(const d of days){
-      const r0=REC.get(d.date+'|'+e.id);if(!r0)continue;
-      const r=(r0.in!=null&&r0.in>maxInS)?{...r0,in:null,badIn:true}:r0;
-      st.days++;
-      const punched=r0.in!=null||r0.out!=null;
+      const r=effRec(REC.get(d.date+'|'+e.id));if(!r)continue;
+      st.days++;if(r.ed)st.edited++;
+      const punched=r.in!=null||r.out!=null;
       const da=dayAcc.get(d.date);da.tot++;
       const w=AG.wd[dow(d.date)];w.rec++;
-      const row={date:d.date,in:r.in,out:r.out,reasons:[...r.reasons],status:'',stay:null,late:null,early:null};
+      const row={date:d.date,in:r.in,out:r.out,ed:r.ed,reasons:[...r.reasons],status:'',stay:null,late:null,early:null,cat:''};
       for(const rs of r.reasons){
         st.reasons[rs]=(st.reasons[rs]||0)+1;
         let a=AG.reasons.get(rs);if(!a){a={name:rs,count:0,emps:new Map(),absent:0};AG.reasons.set(rs,a);}
@@ -468,28 +578,34 @@ function compute(){
       if(punched){
         st.present++;da.pres++;row.status='present';
         if(r.in!=null){
-          st.ins.push(r.in);da.ins.push(r.in);w.ins.push(r.in);w.arr++;
+          st.ins.push(r.in);da.ins.push(r.in);w.ins.push(r.in);w.arr++;AG.insN++;
           AG.extremes.push({date:d.date,id:e.id,name:dispName(e),in:r.in});
+          AG.hist[Math.min(hHi,Math.max(hLo,Math.floor(r.in/900)))-hLo]++;
           const m=Math.floor(r.in/60);
-          if(m>lateMin){st.lates++;st.lateMins.push(m-lateMin);row.late=m-lateMin;w.late++;}
-        } else if(!r.badIn&&r.out!=null)st.noIn++;
-        if(r.out==null&&r.in!=null)st.noOut++;
+          if(m>lateMin){st.lates++;st.lateMins.push(m-lateMin);st.lateTotal+=m-lateMin;row.late=m-lateMin;w.late++;}
+        } else {st.noIn++;st.missDates.push({date:d.date,type:'noIn'});}
+        if(r.out==null&&r.in!=null){st.noOut++;st.missDates.push({date:d.date,type:'noOut'});}
         if(r.in!=null&&r.out!=null){
-          let s=r.in,t=r.out;
-          if(fixed&&S.clamp){s=Math.max(s,startS);t=Math.min(t,endS);}
-          if(t>s&&(t-s)<=16*3600){st.stays.push(t-s);row.stay=t-s;}
+          let s0=r.in,t=r.out;
+          if(S.clamp){s0=Math.max(s0,startS);t=Math.min(t,endS);}
+          if(t>s0&&(t-s0)<=16*3600){st.stays.push(t-s0);row.stay=t-s0;}
         }
-        if(fixed&&r.out!=null){
+        if(r.out!=null){
+          st.outN++;st.outOver.push(Math.max(0,r.out-endS));
           const m=Math.floor(r.out/60);
           if(m<endMin){st.early++;st.earlyMins+=endMin-m;row.early=endMin-m;}
         }
+        row.cat=row.late?'late':row.early?'early':'ok';
+        if(row.cat==='ok'){da.ok++;w.ok++;}
       }else{
         w.abs++;
-        if(r.reasons.size){st.absEx++;row.status='excused';}
-        else{st.absNo++;st.absNoDates.push(d.date);row.status='unexcused';AG.absNoReason++;}
+        if(r.reasons.size){st.absEx++;row.status='excused';row.cat='excused';}
+        else{st.absNo++;st.absNoDates.push(d.date);row.status='unexcused';row.cat='unproc';AG.absNoReason++;}
       }
+      AG.cat[row.cat]++;
       st.recs.push(row);
     }
+    st.deficit=st.lateTotal+st.earlyMins;
     if(st.days)ST.push(st);
   }
   AG.series=days.map(d=>dayAcc.get(d.date));
@@ -503,7 +619,9 @@ function compute(){
   AG.avgIn=mean(allIns);AG.avgStay=mean(allSt);
   AG.lates=all.reduce((a,s)=>a+s.lates,0);
   AG.early=all.reduce((a,s)=>a+s.early,0);
-  AG.fixed=fixed;AG.lateMin=lateMin;AG.endS=endS;AG.startS=startS;
+  AG.deficit=all.reduce((a,s)=>a+s.deficit,0);
+  AG.edited=all.reduce((a,s)=>a+s.edited,0);
+  AG.lateMin=lateMin;AG.startS=startS;
 }
 
 /* ============ مكونات العرض ============ */
@@ -518,14 +636,14 @@ function filtered(list){
 }
 function limit(list){return S.top>0?list.slice(0,S.top):list;}
 function tableHtml(headers,rows,key){
-  EXPORT[key]={headers:headers.map(h=>h.t),rows:rows.map(r=>r.csv)};
+  EXPORT[key]={headers:headers.map(h=>h.t).filter(t=>t!==''),rows:rows.map(r=>r.csv)};
   return `<div class="tw"><table><thead><tr>${headers.map(h=>`<th class="${h.c||''}">${h.t}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.html}</tr>`).join('')||`<tr><td colspan="${headers.length}" class="empty">لا توجد بيانات</td></tr>`}</tbody></table></div>`;
 }
 function toolbar(key,revable){
-  const L={early:['الأبكر أولًا','الأتأخر أولًا'],stay:['الأيام الكاملة الأكثر أولًا','الأيام الكاملة الأقل أولًا']}[key];
+  const L={early:['الأبكر أولًا','الأكثر تأخيرًا أولًا'],stay:['الأيام الكاملة الأكثر أولًا','الأيام الكاملة الأقل أولًا']}[key];
   return `<div class="tools">${revable?`<button class="btn line" data-rev="${key}">الترتيب: ${L[S.rev[key]?1:0]} — انقر للعكس</button>`:''}<span class="sp"></span><button class="btn line" data-csv="${key}">تصدير CSV</button></div>`;
 }
-function lineChart(pts,{fmt=(v)=>v,color='#0f766e',min=null,max=null,h=190}={}){
+function lineChart(pts,{fmt=(v)=>v,color='#0f766e',min=null,max=null,h=190,target=null}={}){
   const W=620,H=h,L=46,R=12,T=12,B=26;
   const ys=pts.map(p=>p.y).filter(v=>v!=null);
   if(!ys.length)return '<div class="empty">لا توجد بيانات</div>';
@@ -545,7 +663,50 @@ function lineChart(pts,{fmt=(v)=>v,color='#0f766e',min=null,max=null,h=190}={}){
     grid+=`<line x1="${L}" x2="${W-R}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e2e7ec"/><text x="${L-6}" y="${(y+4).toFixed(1)}" text-anchor="end" font-size="11" fill="#64707e">${esc(fmt(v))}</text>`;}
   const step=Math.max(1,Math.ceil(pts.length/8));let xl='';
   pts.forEach((p,i)=>{if(i%step===0)xl+=`<text x="${X(i).toFixed(1)}" y="${H-7}" text-anchor="middle" font-size="11" fill="#64707e">${esc(p.x)}</text>`;});
-  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}">${grid}${xl}<path d="${path}" fill="none" stroke="${color}" stroke-width="2"/>${dots}</svg></div>`;
+  const tl=target!=null&&target>=lo&&target<=hi?`<line x1="${L}" x2="${W-R}" y1="${Y(target).toFixed(1)}" y2="${Y(target).toFixed(1)}" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 5"/>`:'';
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}">${grid}${tl}${xl}<path d="${path}" fill="none" stroke="${color}" stroke-width="2"/>${dots}</svg></div>`;
+}
+function ring(p){
+  const r=34,c=2*Math.PI*r,d=c*Math.min(1,Math.max(0,p/100));
+  return `<svg width="86" height="86" viewBox="0 0 86 86"><circle cx="43" cy="43" r="${r}" fill="none" stroke="#dcebe7" stroke-width="10"/><circle cx="43" cy="43" r="${r}" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round" stroke-dasharray="${d.toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 43 43)"/><text x="43" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#115e59">${p.toFixed(1)}%</text></svg>`;
+}
+const CATS=[['ok','ملتزم','#15803d'],['late','تأخر','#d97706'],['early','انصراف مبكر','#eab308'],['excused','غياب بسبب مسجل','#64748b'],['unproc','غياب بدون معالجة','#dc2626']];
+function donutChart(){
+  const tot=AG.recs||1,R=76,r=50,cx=95,cy=95;let a0=-Math.PI/2,paths='',lg='';
+  for(const [k,n,c] of CATS){
+    const v=AG.cat[k];
+    lg+=`<div><i style="background:${c}"></i>${n} <b>${(v/tot*100).toFixed(1)}%</b> <small>(${v})</small></div>`;
+    if(!v)continue;
+    let a1=a0+v/tot*2*Math.PI;if(v===AG.recs)a1=a0+2*Math.PI-0.0001;
+    const big=(a1-a0)>Math.PI?1:0,P=(a,rr)=>`${(cx+rr*Math.cos(a)).toFixed(2)} ${(cy+rr*Math.sin(a)).toFixed(2)}`;
+    paths+=`<path d="M${P(a0,R)} A${R} ${R} 0 ${big} 1 ${P(a1,R)} L${P(a1,r)} A${r} ${r} 0 ${big} 0 ${P(a0,r)}Z" fill="${c}"/>`;
+    a0=a1;
+  }
+  return `<div class="dn"><div class="chart" style="width:190px"><svg viewBox="0 0 190 190">${paths}<text x="95" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#115e59">${AG.recs}</text><text x="95" y="120" text-anchor="middle" font-size="11" fill="#64707e">يوم موظف</text></svg></div><div class="legend">${lg}</div></div>`;
+}
+function wdChart(){
+  const items=AG.wd.map((w,i)=>({n:AR_DAYS[i],v:w.rec?w.ok/w.rec*100:null})).filter(x=>x.v!=null);
+  if(!items.length)return '<div class="empty">لا توجد بيانات</div>';
+  const W=420,Ht=220,T=20,B=30,k=items.length,bw=(W-20)/k,mn=Math.min(...items.map(x=>x.v));
+  let o='';
+  items.forEach((it,i)=>{
+    const h=it.v/100*(Ht-T-B),x=W-10-(i+1)*bw+bw*0.15,w=bw*0.7,low=k>1&&it.v===mn;
+    o+=`<rect x="${x.toFixed(1)}" y="${(Ht-B-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="6" fill="${low?'#d97706':'#0f766e'}"/><text x="${(x+w/2).toFixed(1)}" y="${(Ht-B-h-5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#1b2430">${it.v.toFixed(0)}%</text><text x="${(x+w/2).toFixed(1)}" y="${Ht-10}" text-anchor="middle" font-size="12" fill="#64707e">${it.n}</text>`;
+  });
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${Ht}">${o}</svg></div>`;
+}
+function histChart(){
+  const H=AG.hist,n=H.length,W=560,Ht=220,L=8,R=8,T=18,B=30,bw=(W-L-R)/n,mx=Math.max(...H,1);
+  if(!AG.insN)return '<div class="empty">لا توجد بيانات</div>';
+  let o='';
+  H.forEach((v,i)=>{
+    const b=AG.hLo+i,h=v/mx*(Ht-T-B),x=L+i*bw+bw*0.1,w=bw*0.8,late=b*900>=AG.lateS;
+    const lab=(i===0?'≤':i===n-1?'≥':'')+fmtHM(b*900);
+    o+=`<rect x="${x.toFixed(1)}" y="${(Ht-B-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="4" fill="${late?'#e0a33c':'#0f766e'}"/>${v?`<text x="${(x+w/2).toFixed(1)}" y="${(Ht-B-h-4).toFixed(1)}" text-anchor="middle" font-size="10" fill="#1b2430">${v}</text>`:''}<text x="${(x+w/2).toFixed(1)}" y="${Ht-12}" text-anchor="middle" font-size="9.5" fill="#64707e">${lab}</text>`;
+  });
+  const lx=L+((AG.lateS/900)-AG.hLo)*bw;
+  o+=`<line x1="${lx.toFixed(1)}" x2="${lx.toFixed(1)}" y1="${T-6}" y2="${Ht-B}" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><text x="${(lx-4).toFixed(1)}" y="${T-6}" text-anchor="end" font-size="11" fill="#dc2626">${fmtHM(AG.lateS)}</text>`;
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${Ht}">${o}</svg></div>`;
 }
 function weekdayTable(){
   const rows=[];
@@ -553,13 +714,100 @@ function weekdayTable(){
     rows.push({i,name:AR_DAYS[i],rec:w.rec,abs:w.abs,absR:w.abs/w.rec,avgIn:mean(w.ins),late:w.late,lateR:w.arr?w.late/w.arr:0});});
   const mx=Math.max(...rows.map(r=>r.absR),0.0001);
   const mxl=Math.max(...rows.map(r=>r.lateR),0.0001);
-  const trs=rows.map(r=>({csv:[r.name,r.rec,r.abs,(r.absR*100).toFixed(1)+'%',fmtT(r.avgIn),r.late,(r.lateR*100).toFixed(1)+'%'],
+  const trs=rows.map(r=>({csv:[r.name,fmtT(r.avgIn),(r.absR*100).toFixed(1)+'%',(r.lateR*100).toFixed(1)+'%'],
     html:`<td>${r.name}</td><td class="num">${fmtT(r.avgIn)}</td><td class="num">${(r.absR*100).toFixed(1)}%</td><td>${barCell(r.absR,mx,'r')}</td><td class="num">${(r.lateR*100).toFixed(1)}%</td><td>${barCell(r.lateR,mxl,'w')}</td>`}));
   return tableHtml([{t:'اليوم'},{t:'متوسط الحضور'},{t:'نسبة الغياب'},{t:''},{t:'نسبة التأخر'},{t:''}],trs,'weekday');
 }
 
 /* ============ التبويبات ============ */
-const TABS=[['overview','نظرة عامة'],['early','الأكثر حضورًا مبكرًا'],['stay','الأكثر مكوثًا'],['late','المتأخرون'],['absent','الغياب'],['unproc','غيابات بدون معالجة'],['reasons','أسباب الغياب'],['more','إحصائيات أخرى'],['emp','بطاقة موظف'],['staff','الموظفون'],['days','الأيام']];
+const TABS=[['dash','لوحة الالتزام'],['overview','نظرة عامة'],['ideal','الموظف المثالي'],['early','الأكثر حضورًا مبكرًا'],['stay','الأكثر مكوثًا'],['late','المتأخرون'],['absent','الغياب'],['unproc','غيابات بدون معالجة'],['miss','بصمات ناقصة'],['reasons','أسباب الغياب'],['more','إحصائيات أخرى'],['emp','بطاقة موظف'],['staff','الموظفون'],['days','الأيام']];
+
+/* ----- الموظف المثالي ----- */
+const CRIT=[['full','الحضور الكامل'],['abs','قلة الغياب'],['early','الحضور المبكر'],['out','الانصراف المتأخر'],['stay','المكوث المناسب']];
+function idealScore(s){
+  const W=S.w,tw=(W.full+W.abs+W.early+W.out+W.stay)||1,cl=(x)=>Math.max(0,Math.min(1,x));
+  const win=Math.max(1,hm2s(S.end)-hm2s(S.late));
+  const full=s.days?s.stays.length/s.days:0;
+  const abs=cl(1-(s.days?s.absEx/s.days:0)/0.2);
+  const early=s.ins.length?cl((hm2s(S.late)-mean(s.ins))/1800):0;
+  const noEarly=s.outN?1-s.early/s.outN:0,over=s.outOver.length?mean(s.outOver):0;
+  const out=cl(noEarly*0.7+cl(over/1800)*0.3);
+  const ratio=s.stays.length?mean(s.stays)/win:0;
+  const stay=ratio<=1.3?cl(ratio):Math.max(0.7,1-(ratio-1.3)*0.5);
+  const parts={full,abs,early,out,stay};
+  const raw=(W.full*full+W.abs*abs+W.early*early+W.out*out+W.stay*stay)/tw*100;
+  const ded=Math.min(30,s.deficit/60*1.5);
+  return {score:Math.max(0,raw-ded),raw,ded,parts};
+}
+function idealList(){
+  return ST.filter(s=>s.days>=S.minDays&&s.absNo===0).map(s=>({...s,...idealScore(s)})).sort((a,b)=>b.score-a.score);
+}
+
+function vDash(){
+  const A=AG,tot=A.recs||0,c=A.cat;
+  const commit=tot?c.ok/tot*100:0,onTime=A.insN?(1-A.lates/A.insN)*100:0;
+  const k=(v,l,cl='')=>`<div class="kpi ${cl}"><b>${v}</b><span>${l}</span></div>`;
+  const ys=A.series.filter(d=>d.tot).map(d=>d.ok/d.tot*100);
+  const ymin=ys.length?Math.max(0,Math.floor((Math.min(...ys)-5)/20)*20):0;
+  const pts=A.series.map(d=>({x:fmtD(d.date).slice(0,5),y:d.tot?d.ok/d.tot*100:null}));
+  const idl=idealList(),top=idl[0];
+  let ideal='<div class="empty">لا يوجد موظف مؤهل بحسب الشروط الحالية.</div>';
+  if(top){
+    const rows=idl.slice(1,4).map((s,i)=>({csv:[i+2,s.name,s.score.toFixed(1)],html:`<td class="n">${i+2}</td><td>${nameLink(s)}</td><td class="num"><b>${s.score.toFixed(1)}</b></td><td>${barCell(s.score,100)}</td>`}));
+    ideal=`<div class="star"><div class="medal">★</div><div><div style="font-weight:800;font-size:17px">${nameLink(top)}</div><div class="sub2" style="margin:2px 0 0">الدرجة ${top.score.toFixed(1)} من 100 — ${top.stays.length}/${top.days} يوم كامل — بلا غياب</div></div></div>${rows.length?tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الدرجة'},{t:''}],rows,'dashideal'):''}`;
+  }
+  const dl=ST.filter(s=>s.deficit>0).sort((a,b)=>b.deficit-a.deficit).slice(0,5),dmx=dl.length?dl[0].deficit:1;
+  const drows=dl.map((s,i)=>({csv:[i+1,s.name,s.title,s.lates,s.early,fmtMin(s.deficit)],html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num">${s.lates}</td><td class="num">${s.early}</td><td class="num"><b>${fmtMin(s.deficit)}</b></td><td>${barCell(s.deficit,dmx,'r')}</td>`}));
+  return `<div class="kpis">
+    <div class="kpi hero">${ring(commit)}<div><b>نسبة الالتزام العام</b><span>أيام حضور في الوقت وبدون انصراف مبكر من إجمالي أيام الدوام</span></div></div>
+    ${k(onTime.toFixed(1)+'%','الحضور في الوقت','ok')}
+    ${k(A.lates,'حالات التأخر','warn')}
+    ${k(A.early,'حالات الانصراف المبكر','warn')}
+    ${k(fmtMin(A.deficit),'ساعات النقص (تأخر + انصراف مبكر)','bad')}
+    ${k(A.absNo,'غياب بدون معالجة','bad')}
+  </div>
+  <div class="grid2">
+    <div class="panel"><h2 class="t">الالتزام اليومي</h2><p class="sub2">نسبة الموظفين الملتزمين (حضور في الوقت بلا انصراف مبكر) في كل يوم دوام. الخط الأخضر المتقطع هو الهدف 90%.</p>${lineChart(pts,{fmt:v=>Math.round(v)+'%',min:ymin,max:100,target:90})}</div>
+    <div class="panel"><h2 class="t">توزيع أيام الدوام</h2><p class="sub2">كل يوم لكل موظف مشمول</p>${donutChart()}</div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h2 class="t">الالتزام بحسب أيام الأسبوع</h2><p class="sub2">اليوم الأضعف التزامًا بلون برتقالي</p>${wdChart()}</div>
+    <div class="panel"><h2 class="t">توزيع أوقات الحضور</h2><p class="sub2">كل عمود ربع ساعة. الخط الأحمر هو وقت التأخر ${esc(S.late)}</p>${histChart()}</div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h2 class="t">الموظف المثالي</h2>${ideal}</div>
+    <div class="panel"><h2 class="t">أكثر الموظفين ساعات نقص</h2><p class="sub2">يحتاجون متابعة: مجموع ساعات التأخر والانصراف المبكر</p>${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'تأخر'},{t:'مبكر'},{t:'ساعات النقص'},{t:''}],drows,'dashdef')}</div>
+  </div>`;
+}
+
+function vIdeal(){
+  const list=idealList(),W=S.w,top=list[0];
+  const nUn=ST.filter(s=>s.absNo>0).length,nFew=ST.filter(s=>s.absNo===0&&s.days<S.minDays).length;
+  let star='<div class="empty">لا يوجد موظف مؤهل بحسب الشروط الحالية.</div>';
+  if(top){
+    const crit=CRIT.map(([k,l])=>`<span>${l} <small>(${W[k]}٪)</small></span>${barCell(top.parts[k]*100,100)}<span class="num">${Math.round(top.parts[k]*100)}٪</span>`).join('');
+    star=`<div class="star"><div class="medal">★</div><div style="min-width:230px"><div style="font-weight:800;font-size:18px">${nameLink(top)}</div><div class="sub2" style="margin:2px 0">${esc(top.title)}</div><div>الدرجة <b>${top.score.toFixed(1)}</b> من 100${top.ded>0?` <small>(بعد خصم ${top.ded.toFixed(1)} لساعات النقص ${fmtMin(top.deficit)})</small>`:''}</div></div><div class="crit">${crit}</div></div>`;
+  }
+  const L=limit(list),mx=100;
+  const rows=L.map((s,i)=>({csv:[i+1,s.name,s.title,s.score.toFixed(1),`${s.stays.length}/${s.days}`,s.absEx,fmtT(mean(s.ins)),s.lates,fmtMin(s.deficit),fmtDur(mean(s.stays))],
+    html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num" title="${CRIT.map(([k,l])=>l+' '+Math.round(s.parts[k]*100)+'٪').join(' — ')}"><b>${s.score.toFixed(1)}</b></td><td>${barCell(s.score,mx)}</td><td class="num">${s.stays.length} من ${s.days}</td><td class="num">${s.absEx}</td><td class="num">${fmtT(mean(s.ins))}</td><td class="num">${s.lates}</td><td class="num">${fmtMin(s.deficit)}</td><td class="num">${fmtDur(mean(s.stays))}</td>`}));
+  const hd=[{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'الدرجة'},{t:''},{t:'أيام كاملة'},{t:'غياب بعذر'},{t:'متوسط الحضور'},{t:'مرات التأخر'},{t:'ساعات النقص'},{t:'متوسط المكوث'}];
+  return `<div class="panel"><h2 class="t">الموظف المثالي</h2>
+  <p class="sub2">المؤهَّل هو من لا يوجد له أي غياب بدون سبب مسجل، وله ${S.minDays} أيام دوام على الأقل. الدرجة من 100 موزعة على خمسة معايير: الحضور الكامل (${W.full}٪)، قلة الغياب (${W.abs}٪)، الحضور المبكر (${W.early}٪)، الانصراف المتأخر (${W.out}٪)، المكوث المناسب لطول الدوام (${W.stay}٪). ويُخصم من الدرجة نقطة ونصف عن كل ساعة نقص (تأخر + خروج مبكر). يمكن تعديل الأوزان من إعدادات المؤسسة.</p>
+  <div class="note">المؤهَّلون: ${list.length} موظفًا. غير المؤهلين لوجود غياب بدون سبب: ${nUn}. غير المؤهلين لقلة الأيام: ${nFew}.</div>
+  ${star}${toolbar('ideal',false)}${tableHtml(hd,rows,'ideal')}</div>`;
+}
+
+function vMiss(){
+  const list=filtered(ST.filter(s=>s.missDates.length>0)).sort((a,b)=>b.missDates.length-a.missDates.length||cmpAr(a.name,b.name));
+  const tot=list.reduce((a,s)=>a+s.missDates.length,0),nAll=list.length;
+  if(PRINT_ALL&&S.top>0)list.length=Math.min(list.length,S.top);
+  const lab=(t)=>t==='noOut'?'بلا انصراف':'بلا حضور';
+  const rows=list.map((s,i)=>({csv:[i+1,s.name,s.title,s.noOut,s.noIn,s.missDates.map(m=>fmtD(m.date)+' '+lab(m.type)).join(' ، ')],
+    html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num">${s.noOut}</td><td class="num">${s.noIn}</td><td class="dts">${s.missDates.map(m=>`<a data-emp="${esc(s.id)}" class="tag ${m.type==='noIn'?'ex':'no'}">${fmtD(m.date).slice(0,5)} ${lab(m.type)}</a>`).join(' ')}</td>`}));
+  return `<div class="panel"><h2 class="t">بصمات ناقصة</h2><p class="sub2">أيام فيها بصمة واحدة فقط. إذا غابت بصمة الحضور لا يُحسب تأخر ذلك اليوم، وإذا غابت بصمة الانصراف لا يُحسب خروج مبكر. افتح بطاقة الموظف (بنقر التاريخ) لإضافة الوقت الناقص يدويًا. عدد الموظفين: ${nAll}، وعدد الأيام: ${tot}.${list.length<nAll?` المعروض هنا أعلى ${list.length} فقط، وللقائمة الكاملة افتح التبويب أو غيّر «عدد النتائج» إلى «الكل».`:''}</p>
+  ${toolbar('miss',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'حضور بلا انصراف'},{t:'انصراف بلا حضور'},{t:'التواريخ (انقر لفتح بطاقة الموظف)'}],rows,'miss')}</div>`;
+}
 
 function vOverview(){
   const A=AG;
@@ -576,6 +824,7 @@ function vOverview(){
     ${k(A.absNo,'أيام غياب بدون سبب مسجل','bad')}
     ${k(A.absEx,'أيام غياب بسبب مسجل','warn')}
     ${k(A.lates,`مرات التأخر بعد ${S.late}`,'warn')}
+    ${k(fmtMin(A.deficit),'ساعات النقص (تأخر + خروج مبكر)','bad')}
   </div>
   <div class="grid2">
     <div class="panel"><h2 class="t">نسبة الحضور اليومية</h2><p class="sub2">نسبة من حضر من الموظفين المشمولين في كل يوم دوام</p>${lineChart(dayPts,{fmt:v=>Math.round(v)+'%',min:0,max:100})}</div>
@@ -592,7 +841,7 @@ function vEarly(){
   const rows=list.map((s,i)=>({csv:[i+1,s.name,s.title,fmtT(s.avg),fmtT(s.min),fmtT(s.max),s.ins.length],
     html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num"><b>${fmtT(s.avg)}</b></td><td>${barCell(mx-s.avg+(mx-mn)*.08,(mx-mn)*1.08||1)}</td><td class="num">${fmtT(s.min)}</td><td class="num">${fmtT(s.max)}</td><td class="num">${s.ins.length}</td>`}));
   return `<div class="panel"><h2 class="t">الأكثر حضورًا مبكرًا</h2><p class="sub2">الترتيب بمتوسط وقت الحضور على كل الأيام التي سُجّل فيها حضور (الحد الأدنى ${S.minDays} أيام). الشريط الأطول يعني حضورًا أبكر.</p>
-  ${toolbar('early',true)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'متوسط الحضور'},{t:''},{t:'أبكر حضور'},{t:'أتأخر حضور'},{t:'الأيام'}],rows,'early')}</div>`;
+  ${toolbar('early',true)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'متوسط الحضور'},{t:''},{t:'أبكر حضور'},{t:'الأكثر تأخيرًا'},{t:'الأيام'}],rows,'early')}</div>`;
 }
 
 function vStay(){
@@ -602,20 +851,20 @@ function vStay(){
   const mx=Math.max(...all.map(s=>s.avg),1);
   const rows=list.map((s,i)=>({csv:[i+1,s.name,s.title,s.full,s.noOut,fmtDur(s.avg),(s.tot/3600).toFixed(1)],
     html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num"><b>${s.full}</b></td><td class="num">${s.noOut}</td><td class="num"><b>${fmtDur(s.avg)}</b></td><td>${barCell(s.avg,mx)}</td><td class="num">${(s.tot/3600).toFixed(1)} س</td>`}));
-  const note=(AG.fixed&&S.clamp)?'<div class="note">المكوث محسوب ضمن وقت الدوام المحدد فقط، فلن يظهر فرق بين من يبقى بعد نهاية الدوام.</div>':'';
+  const note=S.clamp?'<div class="note">المكوث محسوب ضمن وقت الدوام المحدد فقط، فلن يظهر فرق بين من يبقى بعد نهاية الدوام.</div>':'';
   return `<div class="panel"><h2 class="t">الأكثر مكوثًا في العمل</h2><p class="sub2">الترتيب أولًا بعدد الأيام الكاملة (دخول وخروج) من الأكثر إلى الأقل، وعند التساوي بمتوسط المكوث. الأيام التي فيها حضور بلا انصراف لا تدخل في المتوسط، وتظهر في عمود مستقل. الحد الأدنى للدخول في الترتيب ${S.minDays} أيام كاملة.</p>${note}
   ${toolbar('stay',true)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'أيام كاملة'},{t:'حضور بلا انصراف'},{t:'متوسط المكوث'},{t:''},{t:'إجمالي الساعات'}],rows,'stay')}</div>`;
 }
 
 function vLate(){
-  let list=filtered(ST.filter(s=>s.lates>0)).map(s=>({...s,avgL:mean(s.lateMins),maxL:Math.max(...s.lateMins),lastIn:Math.max(...s.ins)}));
+  let list=filtered(ST.filter(s=>s.lates>0)).map(s=>({...s,avgL:mean(s.lateMins),lastIn:Math.max(...s.ins)}));
   list.sort((a,b)=>b.lates-a.lates||b.avgL-a.avgL);
   const total=list.length;list=limit(list);
   const mx=Math.max(...list.map(s=>s.lates),1);
-  const rows=list.map((s,i)=>({csv:[i+1,s.name,s.title,s.lates,pct(s.lates,s.ins.length),Math.round(s.avgL),s.maxL,fmtT(s.lastIn)],
-    html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num"><b>${s.lates}</b></td><td>${barCell(s.lates,mx,'w')}</td><td class="num">${pct(s.lates,s.ins.length)}</td><td class="num">${fmtMin(s.avgL)}</td><td class="num">${fmtMin(s.maxL)}</td><td class="num">${fmtT(s.lastIn)}</td>`}));
-  return `<div class="panel"><h2 class="t">المتأخرون بعد الساعة ${esc(S.late)}</h2><p class="sub2">عدد الموظفين المتأخرين مرة واحدة على الأقل: ${total}. غيّر وقت التأخر من الإعدادات أعلاه وستتحدث القائمة فورًا.</p>
-  ${toolbar('late',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'مرات التأخر'},{t:''},{t:'نسبة من أيام حضوره'},{t:'متوسط التأخر'},{t:'أطول تأخر'},{t:'أتأخر حضور'}],rows,'late')}</div>`;
+  const rows=list.map((s,i)=>({csv:[i+1,s.name,s.title,s.lates,pct(s.lates,s.ins.length),Math.round(s.avgL),Math.round(s.lateTotal),fmtT(s.lastIn),Math.round(s.deficit)],
+    html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="ttl">${esc(s.title)}</td><td class="num"><b>${s.lates}</b></td><td>${barCell(s.lates,mx,'w')}</td><td class="num">${pct(s.lates,s.ins.length)}</td><td class="num">${fmtMin(s.avgL)}</td><td class="num">${fmtMin(s.lateTotal)}</td><td class="num">${fmtT(s.lastIn)}</td><td class="num"><b>${fmtMin(s.deficit)}</b></td>`}));
+  return `<div class="panel"><h2 class="t">المتأخرون بعد الساعة ${esc(S.late)}</h2><p class="sub2">عدد الموظفين المتأخرين مرة واحدة على الأقل: ${total}. «ساعات النقص» = مجموع دقائق التأخر + دقائق الانصراف المبكر. غيّر وقت التأخر من إعدادات المؤسسة وستتحدث القائمة فورًا.</p>
+  ${toolbar('late',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'مرات التأخر'},{t:''},{t:'نسبة من أيام حضوره'},{t:'متوسط التأخر'},{t:'مجموع التأخر'},{t:'الأكثر تأخيرًا'},{t:'ساعات النقص'}],rows,'late')}</div>`;
 }
 
 function vAbsent(){
@@ -650,18 +899,11 @@ function vReasons(){
 function vMore(){
   const parts=[];
   // الخروج المبكر
-  if(AG.fixed){
+  {
     let l=filtered(ST.filter(s=>s.early>0)).sort((a,b)=>b.early-a.early||b.earlyMins-a.earlyMins);
     const t=l.length;l=limit(l);const mx=Math.max(...l.map(s=>s.early),1);
-    const rows=l.map((s,i)=>({csv:[i+1,s.name,s.early,Math.round(s.earlyMins)],html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="num"><b>${s.early}</b></td><td>${barCell(s.early,mx,'w')}</td><td class="num">${fmtMin(s.earlyMins/s.early)}</td>`}));
-    parts.push(`<div class="panel"><h2 class="t">الخروج قبل نهاية الدوام (${esc(S.end)})</h2><p class="sub2">عدد الموظفين: ${t}</p>${toolbar('early2',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'عدد المرات'},{t:''},{t:'متوسط الإبكار'}],rows,'early2')}</div>`);
-  }else parts.push(`<div class="panel"><h2 class="t">الخروج قبل نهاية الدوام</h2><div class="note">اختر «محدد» في وقت الدوام ليظهر هذا القسم.</div></div>`);
-  // نسيان البصمة
-  {
-    let l=filtered(ST.filter(s=>s.noOut+s.noIn>0)).sort((a,b)=>(b.noOut+b.noIn)-(a.noOut+a.noIn));
-    const t=l.length;l=limit(l);const mx=Math.max(...l.map(s=>s.noOut+s.noIn),1);
-    const rows=l.map((s,i)=>({csv:[i+1,s.name,s.noOut,s.noIn],html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="num">${s.noOut}</td><td class="num">${s.noIn}</td><td>${barCell(s.noOut+s.noIn,mx,'w')}</td>`}));
-    parts.push(`<div class="panel"><h2 class="t">نقص البصمة</h2><p class="sub2">أيام فيها حضور بلا انصراف، أو انصراف بلا حضور. عدد الموظفين: ${t}</p>${toolbar('miss',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'حضور بلا انصراف'},{t:'انصراف بلا حضور'},{t:''}],rows,'miss')}</div>`);
+    const rows=l.map((s,i)=>({csv:[i+1,s.name,s.early,Math.round(s.earlyMins/s.early),Math.round(s.earlyMins)],html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="num"><b>${s.early}</b></td><td>${barCell(s.early,mx,'w')}</td><td class="num">${fmtMin(s.earlyMins/s.early)}</td><td class="num">${fmtMin(s.earlyMins)}</td>`}));
+    parts.push(`<div class="panel"><h2 class="t">الخروج قبل ${esc(S.end)}</h2><p class="sub2">عدد الموظفين: ${t}</p>${toolbar('early2',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'عدد المرات'},{t:''},{t:'متوسط الخروج المبكر'},{t:'إجمالي النقص'}],rows,'early2')}</div>`);
   }
   // انتظام
   {
@@ -670,16 +912,17 @@ function vMore(){
     const rows=l.map((s,i)=>({csv:[i+1,s.name,fmtT(mean(s.ins)),s.sd.toFixed(1)],html:`<td class="n">${i+1}</td><td>${nameLink(s)}</td><td class="num">${fmtT(mean(s.ins))}</td><td class="num"><b>${s.sd.toFixed(1)}</b> د</td><td>${barCell(s.sd,mx)}</td>`}));
     parts.push(`<div class="panel"><h2 class="t">الأكثر انتظامًا في وقت الحضور</h2><p class="sub2">الانحراف المعياري لوقت الحضور بالدقائق. الرقم الأصغر يعني حضورًا في وقت ثابت تقريبًا.</p>${toolbar('reg',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'متوسط الحضور'},{t:'التذبذب'},{t:''}],rows,'reg')}</div>`);
   }
-  // أبكر وأتأخر
+  // أبكر وأكثر تأخيرًا
   {
     const ex=[...AG.extremes].sort((a,b)=>a.in-b.in);
     const f=(arr)=>arr.map(x=>`<tr><td>${fmtD(x.date)} <span class="tag">${AR_DAYS[dow(x.date)]}</span></td><td><a data-emp="${esc(x.id)}">${esc(x.name)}</a></td><td class="num"><b>${fmtT(x.in)}</b></td></tr>`).join('');
-    parts.push(`<div class="grid2"><div class="panel"><h2 class="t">أبكر 10 حضور مسجل</h2><div class="tw"><table><tbody>${f(ex.slice(0,10))}</tbody></table></div></div>
-      <div class="panel"><h2 class="t">أتأخر 10 حضور مسجل</h2><div class="tw"><table><tbody>${f(ex.slice(-10).reverse())}</tbody></table></div></div></div>`);
+    parts.push(`<div class="grid2"><div class="panel"><h2 class="t">أبكر 10 حضورات مسجلة</h2><div class="tw"><table><tbody>${f(ex.slice(0,10))}</tbody></table></div></div>
+      <div class="panel"><h2 class="t">أكثر 10 حضورات تأخيرًا</h2><div class="tw"><table><tbody>${f(ex.slice(-10).reverse())}</tbody></table></div></div></div>`);
   }
   return parts.join('');
 }
 
+const hms=(s)=>s==null?'':`${pad(Math.floor(s/3600)%24)}:${pad(Math.floor(s%3600/60))}:${pad(Math.floor(s%60))}`;
 function vEmp(){
   const opts=[...ST].sort((a,b)=>cmpAr(a.name,b.name)).map(s=>`<option value="${esc(s.id)}" ${S.emp===s.id?'selected':''}>${esc(s.name)}</option>`).join('');
   const sel=ST.find(s=>s.id===S.emp);
@@ -690,14 +933,20 @@ function vEmp(){
     const fh=(v)=>`${pad(Math.floor(v))}:${pad(Math.round((v%1)*60)%60)}`;
     const trs=e.recs.map(r=>{
       const st=r.status==='present'?'<span class="tag ok">حاضر</span>':r.status==='excused'?`<span class="tag ex">${esc(r.reasons.join('، '))}</span>`:'<span class="tag no">غياب بدون سبب</span>';
-      return {csv:[fmtD(r.date),AR_DAYS[dow(r.date)],fmtT(r.in),fmtT(r.out),r.stay!=null?fmtDur(r.stay):'',r.status==='present'?'حاضر':r.status==='excused'?r.reasons.join('، '):'غياب بدون سبب'],
-        html:`<td>${fmtD(r.date)}</td><td>${AR_DAYS[dow(r.date)]}</td><td class="num">${fmtT(r.in)}</td><td class="num">${fmtT(r.out)}</td><td class="num">${r.stay!=null?fmtDur(r.stay):'—'}</td><td>${r.late?`<span class="tag no">متأخر ${fmtMin(r.late)}</span>`:''}</td><td>${st}</td>`};});
+      const key=r.date+'|'+e.id;
+      const cell=(f)=>{const v=f==='in'?r.in:r.out;
+        if(PRINTING)return `<td class="num">${fmtT(v)}</td>`;
+        const edf=r.ed&&r.ed[f]!==undefined;
+        return `<td class="num"><input type="time" step="1" class="tm${edf?' ed':''}" data-edit="${f}" data-k="${esc(key)}" value="${hms(v)}"></td>`;};
+      const note=r.ed?`<span class="tag edt">معدَّل يدويًا</span>${PRINTING?'':` <a data-editreset="${esc(key)}">استعادة الأصل</a>`}`:'';
+      return {csv:[fmtD(r.date),AR_DAYS[dow(r.date)],fmtT(r.in),fmtT(r.out),r.stay!=null?fmtDur(r.stay):'',r.late?fmtMin(r.late):'',r.early?fmtMin(r.early):'',r.status==='present'?'حاضر':r.status==='excused'?r.reasons.join('، '):'غياب بدون سبب',r.ed?'معدَّل يدويًا':''],
+        html:`<td>${fmtD(r.date)}</td><td>${AR_DAYS[dow(r.date)]}</td>${cell('in')}${cell('out')}<td class="num">${r.stay!=null?fmtDur(r.stay):'—'}</td><td>${r.late?`<span class="tag no">متأخر ${fmtMin(r.late)}</span> `:''}${r.early?`<span class="tag ex">خروج مبكر ${fmtMin(r.early)}</span>`:''}</td><td>${st}</td><td>${note}</td>`};});
     body=`<div class="kpis">
       ${k(esc(e.title),'المسمى الوظيفي')}${k(e.days,'أيام الدوام')}${k(pct(e.present,e.days),'نسبة الحضور','ok')}
-      ${k(fmtT(mean(e.ins)),'متوسط الحضور')}${k(fmtT(e.ins.length?Math.min(...e.ins):null),'أبكر حضور')}${k(fmtT(e.ins.length?Math.max(...e.ins):null),'أتأخر حضور')}
-      ${k(fmtDur(mean(e.stays)),'متوسط المكوث')}${k(e.lates,'مرات التأخر','warn')}${k(e.absNo,'غياب بدون سبب','bad')}${k(e.absEx,'غياب بسبب مسجل','warn')}</div>
+      ${k(fmtT(mean(e.ins)),'متوسط الحضور')}${k(fmtT(e.ins.length?Math.min(...e.ins):null),'أبكر حضور')}${k(fmtT(e.ins.length?Math.max(...e.ins):null),'الأكثر تأخيرًا')}
+      ${k(fmtDur(mean(e.stays)),'متوسط المكوث')}${k(e.lates,'مرات التأخر','warn')}${k(e.early,'مرات الخروج المبكر','warn')}${k(fmtMin(e.deficit),'ساعات النقص','bad')}${k(e.absNo,'غياب بدون سبب','bad')}${k(e.absEx,'غياب بسبب مسجل','warn')}</div>
       <div class="panel"><h2 class="t">وقت الحضور يوميًا</h2>${lineChart(pts,{fmt:fh,color:'#b45309'})}</div>
-      <div class="panel"><h2 class="t">سجل الأيام</h2>${toolbar('empdays',false)}${tableHtml([{t:'التاريخ'},{t:'اليوم'},{t:'الحضور'},{t:'الانصراف'},{t:'المكوث'},{t:'تأخر'},{t:'الحالة'}],trs,'empdays')}</div>`;
+      <div class="panel"><h2 class="t">سجل الأيام</h2>${PRINTING?'':`<p class="sub2">إذا نسي الموظف البصمة فعدّل وقت الحضور أو الانصراف في الخانة مباشرة (أو أضف وقتًا ناقصًا)، وتتحدث كل الإحصائيات والتصدير فورًا. تُحفظ التعديلات وتدخل في النسخة الاحتياطية.${e.edited?` عدد الأيام المعدَّلة لهذا الموظف: ${e.edited}.`:''}</p>`}${toolbar('empdays',false)}${tableHtml([{t:'التاريخ'},{t:'اليوم'},{t:'الحضور'},{t:'الانصراف'},{t:'المكوث'},{t:'تأخر / خروج مبكر'},{t:'الحالة'},{t:'ملاحظة'}],trs,'empdays')}</div>`;
   }
   return `<div class="panel"><div class="row"><label><b>الموظف</b> <select id="empSel"><option value="">— اختر —</option>${opts}</select></label></div></div>${body}`;
 }
@@ -712,14 +961,15 @@ function vUnproc(){
   ${toolbar('unproc',false)}${tableHtml([{t:'#',c:'n'},{t:'الموظف'},{t:'الوظيفة'},{t:'عدد الأيام'},{t:'تواريخ الغياب غير المعالج'}],rows,'unproc')}</div>`;
 }
 
+function origHtml(e){return dispName(e)!==e.raw?`الاسم في الكشف: ${esc(e.raw)}${PERS.names[e.id]?` <a data-nmreset="${esc(e.id)}">استعادة</a>`:''}`:'';}
 function vStaff(){
   const all=[...EMP.values()].sort((a,b)=>cmpAr(dispName(a),dispName(b)));
   const inc=all.filter(e=>!PERS.excluded[e.id]).length;
   const trs=all.map(e=>{
-    const st=EMPSTAT.get(e.id)||{punch:0,days:0,last:null},ex=!!PERS.excluded[e.id],ch=!!PERS.names[e.id];
+    const st=EMPSTAT.get(e.id)||{punch:0,days:0,last:null},ex=!!PERS.excluded[e.id];
     return `<tr data-row="${esc(e.id)}" class="${ex?'exd':''}" data-q="${esc(dispName(e)+' '+e.name+' '+e.id+' '+e.title)}">
       <td><input type="checkbox" data-inc="${esc(e.id)}" ${ex?'':'checked'}></td>
-      <td><input type="text" class="nm" data-nm="${esc(e.id)}" value="${esc(dispName(e))}"> <span class="orig" ${ch?'':'hidden'}>الاسم في الكشف: ${esc(e.name)} <a data-nmreset="${esc(e.id)}">استعادة</a></span></td>
+      <td><input type="text" class="nm" data-nm="${esc(e.id)}" value="${esc(dispName(e))}"> <span class="orig">${origHtml(e)}</span></td>
       <td class="num">${esc(e.id)}</td><td class="ttl">${esc(e.title)}</td><td class="num">${st.punch} من ${st.days}</td><td class="num">${st.last?fmtD(st.last):'—'}</td></tr>`;
   }).join('');
   return `<div class="panel"><h2 class="t">الموظفون</h2><p class="sub2">ألغِ الاختيار عمّن لا تريد احتسابه (غير موجود في المدرسة مثلًا) فيخرج من كل الإحصائيات والتصدير. عدّل الاسم في الحقل مباشرة. كل تعديل يُحفظ تلقائيًا بالرقم الوظيفي ويبقى عند رفع كشف جديد.</p>
@@ -729,21 +979,26 @@ function vStaff(){
 }
 
 function vDays(){
-  const trs=DAYS.map(d=>({csv:[fmtD(d.date),AR_DAYS[dow(d.date)],d.pun,d.staff,d.auto?'دوام':'عطلة',dayOn(d)?'نعم':'لا'],
-    html:`<td><input type="checkbox" data-day="${d.date}" ${dayOn(d)?'checked':''}></td><td>${fmtD(d.date)}</td><td>${AR_DAYS[dow(d.date)]}</td><td class="num">${d.pun} من ${d.staff}</td><td>${d.auto?'<span class="tag ok">دوام</span>':'<span class="tag">عطلة (لا بصمات)</span>'}</td>`}));
-  return `<div class="panel"><h2 class="t">الأيام المحتسبة</h2><p class="sub2">اكتُشفت العطل تلقائيًا (اليوم الذي لا بصمات فيه تقريبًا). يمكنك تعديل أي يوم يدويًا، وتتحدث كل الإحصائيات فورًا.</p>
+  const why=(d)=>d.auto?'<span class="tag ok">دوام</span>':(d.staff>0&&d.pun>=0.3*d.staff&&d.punches<S.minPunch?`<span class="tag">غير محسوب (بصمات أقل من ${S.minPunch})</span>`:'<span class="tag">عطلة (لا بصمات)</span>');
+  const trs=DAYS.map(d=>({csv:[fmtD(d.date),AR_DAYS[dow(d.date)],d.pun,d.staff,d.punches,d.auto?'دوام':'غير محسوب',dayOn(d)?'نعم':'لا'],
+    html:`<td><input type="checkbox" data-day="${d.date}" ${dayOn(d)?'checked':''}></td><td>${fmtD(d.date)}</td><td>${AR_DAYS[dow(d.date)]}</td><td class="num">${d.pun} من ${d.staff}</td><td class="num">${d.punches}</td><td>${why(d)}</td>`}));
+  return `<div class="panel"><h2 class="t">الأيام المحتسبة</h2><p class="sub2">اكتُشفت العطل تلقائيًا: اليوم الذي بصم فيه أقل من 30% من الموظفين أو قلّت بصمات المدرسة فيه عن ${S.minPunch} لا يُحتسب. يمكنك تعديل أي يوم يدويًا، وتتحدث كل الإحصائيات فورًا.</p>
   <div class="tools"><button class="btn line" id="daysAll">تحديد الكل</button><button class="btn line" id="daysAuto">استعادة الاكتشاف التلقائي</button><span class="sp"></span><button class="btn line" data-csv="days">تصدير CSV</button></div>
-  ${tableHtml([{t:'احتساب'},{t:'التاريخ'},{t:'اليوم'},{t:'من بصم'},{t:'الحالة المكتشفة'}],trs,'days')}</div>`;
+  ${tableHtml([{t:'احتساب'},{t:'التاريخ'},{t:'اليوم'},{t:'من بصم'},{t:'عدد البصمات'},{t:'الحالة المكتشفة'}],trs,'days')}</div>`;
 }
 
-const VIEWS={overview:vOverview,early:vEarly,stay:vStay,late:vLate,absent:vAbsent,unproc:vUnproc,reasons:vReasons,more:vMore,emp:vEmp,staff:vStaff,days:vDays};
+const VIEWS={dash:vDash,overview:vOverview,ideal:vIdeal,early:vEarly,stay:vStay,late:vLate,absent:vAbsent,unproc:vUnproc,miss:vMiss,reasons:vReasons,more:vMore,emp:vEmp,staff:vStaff,days:vDays};
 
+function renderStrip(){
+  $('#chips').innerHTML=[`التأخر بعد ${S.late}`,`الانصراف المبكر قبل ${S.end}`,`الفترة ${fmtD(S.from).slice(0,5)} ← ${fmtD(S.to).slice(0,5)}`,`الحد الأدنى للأيام ${S.minDays}`,`الحراس ${S.catsOff.has('حارس')?'مستبعدون':'مشمولون'}`].map(t=>`<span class="chipi">${esc(t)}</span>`).join('');
+}
 function render(){
   compute();
   const nav=$('#tabs');
   if(!nav.children.length)nav.innerHTML=TABS.map(([k,t])=>`<button data-tab="${k}">${t}</button>`).join('')+'<span class="sp"></span><button class="btn line" id="pdfTab" style="align-self:center">تصدير PDF — التبويب المعروض</button>';
   for(const btn of nav.querySelectorAll('[data-tab]'))btn.classList.toggle('on',btn.dataset.tab===S.tab);
   const pb=$('#pdfTab');if(pb)pb.hidden=(S.tab==='staff');
+  renderStrip();
   $('#view').innerHTML=VIEWS[S.tab]();
   saveSess();
 }
@@ -753,33 +1008,45 @@ function renderCats(){
   const cnt={};for(const e of EMP.values())cnt[e.cat]=(cnt[e.cat]||0)+1;
   $('#cats').innerHTML=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<span class="chip ${S.cats.has(c)?'on':''}" data-cat="${esc(c)}">${esc(c)} (${n})</span>`).join('');
 }
+function updateWTotal(){const t=Object.values(S.w).reduce((a,b)=>a+b,0);const el=$('#wTotal');el.textContent=t+'٪';el.classList.toggle('bad',t!==100);}
+function readWeights(){
+  const g=(id,d)=>{const v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:d;};
+  S.w={full:g('#wFull',30),abs:g('#wAbs',15),early:g('#wEarly',20),out:g('#wOut',15),stay:g('#wStay',20)};
+  updateWTotal();
+}
 function readSettings(){
-  S.mode=document.querySelector('input[name=mode]:checked').value;
-  S.start=$('#tStart').value||'07:10';S.end=$('#tEnd').value||'13:00';S.late=$('#tLate').value||'07:10';S.maxIn=$('#tMaxIn').value||'11:00';
-  S.clamp=$('#clamp').checked&&S.mode==='fixed';
-  S.minDays=Math.max(1,+$('#minDays').value||1);S.top=+$('#topN').value;
+  S.late=$('#tLate').value||'07:10';S.start=S.late;S.end=$('#tEnd').value||'13:00';
+  S.clamp=$('#clamp').checked;
+  S.minDays=Math.max(1,+$('#minDays').value||1);S.minPunch=Math.max(0,+$('#minPunch').value||0);S.top=+$('#topN').value;
   S.from=$('#dFrom').value||DAYS[0].date;S.to=$('#dTo').value||DAYS[DAYS.length-1].date;
   S.q=$('#q').value;
-  $('#tStart').disabled=$('#tEnd').disabled=S.mode!=='fixed';
-  $('#clamp').disabled=S.mode!=='fixed';
+  readWeights();
 }
 
-
-function settingsSnap(){return {mode:S.mode,start:S.start,end:S.end,late:S.late,clamp:S.clamp,minDays:S.minDays,top:S.top,maxIn:S.maxIn,lateTouched,catsOff:[...S.catsOff]};}
+function settingsSnap(){return {late:S.late,end:S.end,clamp:S.clamp,minDays:S.minDays,minPunch:S.minPunch,top:S.top,w:S.w,catsOff:[...S.catsOff]};}
 function saveSess(){
   if(!DAYS.length){saveStatus(LS.set('att_sess',{settings:settingsSnap()}));return;}
   const manual={};DAYS.forEach(d=>{if(d.manual!==undefined)manual[d.date]=d.manual;});
   saveStatus(LS.set('att_sess',{settings:settingsSnap(),tab:S.tab,emp:S.emp,reason:S.reason,rev:S.rev,from:S.from,to:S.to,manual}));
 }
+function syncOrgUI(){$('#orgTitle').value=ORG.title||'';$('#orgName').value=ORG.name||'';$('#orgOrg').value=ORG.org||'';renderGreet();}
+function syncNamesUI(){
+  $('#dictTxt').value=PERS.dict==null?DEF_DICT:PERS.dict;
+  $('#yaTxt').value=PERS.yaExc==null?DEF_YA:PERS.yaExc;
+  $('#yaOn').checked=PERS.yaOn!==false;
+}
 function applySettingsToUI(){
-  document.querySelector(`input[name=mode][value=${S.mode}]`).checked=true;
-  $('#tStart').value=S.start;$('#tEnd').value=S.end;$('#tLate').value=S.late;$('#tMaxIn').value=S.maxIn;
-  $('#clamp').checked=S.clamp;$('#minDays').value=S.minDays;$('#topN').value=String(S.top);
+  $('#tLate').value=S.late;$('#tEnd').value=S.end;
+  $('#clamp').checked=S.clamp;$('#minDays').value=S.minDays;$('#minPunch').value=S.minPunch;$('#topN').value=String(S.top);
+  $('#wFull').value=S.w.full;$('#wAbs').value=S.w.abs;$('#wEarly').value=S.w.early;$('#wOut').value=S.w.out;$('#wStay').value=S.w.stay;
+  updateWTotal();
 }
 function loadSettings(snap){
   if(!snap)return;
-  for(const k of ['mode','start','end','late','clamp','minDays','top','maxIn'])if(snap[k]!==undefined)S[k]=snap[k];
-  S.catsOff=new Set(snap.catsOff||['حارس']);lateTouched=!!snap.lateTouched;
+  for(const k of ['late','end','clamp','minDays','minPunch','top'])if(snap[k]!==undefined)S[k]=snap[k];
+  if(snap.w)S.w=Object.assign({},S.w,snap.w);
+  S.start=S.late;
+  S.catsOff=new Set(snap.catsOff||['حارس']);
   applySettingsToUI();
 }
 function syncCats(){S.cats=new Set([...new Set([...EMP.values()].map(e=>e.cat))].filter(c=>!S.catsOff.has(c)));}
@@ -801,7 +1068,7 @@ function maybeReview(){
 /* ============ نسخة احتياطية ============ */
 function downloadBackup(){
   const n=new Date();
-  const data={type:'att-backup',v:1,savedAt:n.toISOString(),pers:PERS,settings:settingsSnap()};
+  const data={type:'att-backup',v:2,savedAt:n.toISOString(),pers:PERS,settings:settingsSnap(),org:ORG};
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,1)],{type:'application/json'}));
   a.download=`att-backup-${n.getFullYear()}${pad(n.getMonth()+1)}${pad(n.getDate())}.json`;
   document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);
@@ -810,12 +1077,46 @@ async function restoreBackup(file){
   try{
     const o=JSON.parse(await file.text());
     if(!o||o.type!=='att-backup')throw new Error('bad');
-    PERS=Object.assign({excluded:{},seen:{},names:{}},o.pers||{});savePers();
+    PERS=Object.assign(PERS_DEF(),o.pers||{});savePers();
+    if(o.org){ORG=Object.assign({title:'مدير',name:'',org:''},o.org);saveOrg();}
+    syncOrgUI();syncNamesUI();
     loadSettings(o.settings);
-    if(DAYS.length){recalcDays();syncCats();readSettings();renderCats();render();}else saveSess();
+    if(DAYS.length){refixNames();recalcDays();syncCats();readSettings();renderCats();render();}else saveSess();
     alert('تمت استعادة النسخة الاحتياطية.');
   }catch(e){alert('هذا الملف ليس نسخة احتياطية صالحة.');}
 }
+
+/* ============ نافذة الأسئلة بعد الاستيراد ============ */
+let SETUP_CB=null;
+function updateSetupEx(){
+  const l=hm2s($('#sLate').value),e=hm2s($('#sEnd').value);
+  if(l==null||e==null){$('#sEx').textContent='';return;}
+  $('#sEx').innerHTML=`مثال: حضور ${fmtHM(l+1800)} ← <b>متأخر 30 دقيقة</b> · انصراف ${fmtHM(e-2700)} ← <b>خروج مبكر 45 دقيقة</b> · مجموع النقص <b>1 س 15 د</b>`;
+}
+function openSetup(cb){
+  SETUP_CB=cb||null;
+  $('#setupInfo').textContent=`تمّ تحليل الكشف: ${EMP.size} موظفًا و${DAYS.length} يومًا. أجب عن السؤالين ليُحسب كل شيء بحسب نظام مؤسستك.`;
+  $('#sLate').value=S.late;$('#sEnd').value=S.end;
+  $('#oTitle').value=ORG.title||'';$('#oName').value=ORG.name||'';$('#oOrg').value=ORG.org||'';
+  updateSetupEx();$('#setup').hidden=false;
+}
+function closeSetup(){
+  const l=$('#sLate').value,e=$('#sEnd').value;
+  if(!l||!e){alert('أدخل الوقتين أولًا.');return;}
+  $('#tLate').value=l;$('#tEnd').value=e;
+  ORG={title:$('#oTitle').value.trim(),name:$('#oName').value.trim(),org:$('#oOrg').value.trim()};
+  saveOrg();syncOrgUI();
+  readSettings();recalcDays();render();
+  $('#setup').hidden=true;
+  const cb=SETUP_CB;SETUP_CB=null;if(cb)cb();
+}
+
+/* ============ لوحة الإعدادات الجانبية ============ */
+function openDrawer(sec){
+  $('#drawer').classList.add('open');$('#drawer').setAttribute('aria-hidden','false');$('#ov').hidden=false;
+  if(sec){const d=$('#sec-'+sec);if(d){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),30);}}
+}
+function closeDrawer(){$('#drawer').classList.remove('open');$('#drawer').setAttribute('aria-hidden','true');$('#ov').hidden=true;}
 
 /* ============ تحميل وعرض ============ */
 function start(rows,name,pages,hdr,sess){
@@ -828,7 +1129,7 @@ function start(rows,name,pages,hdr,sess){
   const okP=pf&&pt&&pf<=pt;
   $('#dFrom').value=S.from=okP?pf:DAYS[0].date;$('#dTo').value=S.to=okP?pt:DAYS[DAYS.length-1].date;
   $('#dFrom').removeAttribute('min');$('#dTo').removeAttribute('min');$('#dFrom').removeAttribute('max');$('#dTo').removeAttribute('max');
-  S.tab='overview';S.rev={};S.emp=null;S.reason=null;
+  S.tab='dash';S.rev={};S.emp=null;S.reason=null;
   if(sess){
     if(VIEWS[sess.tab])S.tab=sess.tab;S.emp=sess.emp||null;S.reason=sess.reason||null;S.rev=sess.rev||{};
     if(sess.from&&sess.to){$('#dFrom').value=S.from=sess.from;$('#dTo').value=S.to=sess.to;}
@@ -836,8 +1137,8 @@ function start(rows,name,pages,hdr,sess){
   }
   META={name,pages,hdr};
   $('#fileInfo').textContent=`${hdr.school?hdr.school+' — ':''}${name} — ${DAYS.length} يومًا في الكشف، ${EMP.size} موظفًا (بين ${fmtD(DAYS[0].date)} و ${fmtD(DAYS[DAYS.length-1].date)})`;
-  $('#drop').hidden=true;$('#app').hidden=false;$('#btnChange').hidden=false;$('#pdfAll').hidden=false;
-  renderCats();readSettings();render();return true;
+  $('#drop').hidden=true;$('#app').hidden=false;$('#btnChange').hidden=false;$('#pdfAll').hidden=false;$('#btnOrg').hidden=false;
+  renderCats();readSettings();recalcDays();render();return true;
 }
 async function handleFile(f){
   if(!f)return;
@@ -848,7 +1149,7 @@ async function handleFile(f){
     $('#progTxt').textContent=`تمت قراءة ${res.rows.length} سطرًا`;
     if(start(res.rows,f.name,res.pages,res.hdr)){
       LS.set('att_last',{name:f.name,at:Date.now(),hdr:res.hdr,rows:res.rows.map(r=>[r.date,r.id,r.name,r.title,r.inSec,r.outSec,r.reason])});
-      maybeReview();
+      openSetup(maybeReview);
     }
   }catch(err){
     console.error(err);$('#progTxt').textContent='تعذّرت قراءة الملف: '+(err&&err.message||err);
@@ -861,23 +1162,40 @@ const drop=$('#drop');
 ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,(e)=>{e.preventDefault();drop.classList.remove('over');}));
 drop.addEventListener('drop',(e)=>handleFile(e.dataTransfer.files[0]));
 $('#pdfAll').onclick=()=>exportPdf('all');
-$('#btnChange').onclick=()=>{$('#pdfAll').hidden=true;$('#app').hidden=true;$('#drop').hidden=false;$('#btnChange').hidden=true;$('#prog').hidden=true;$('#progTxt').textContent='';$('#file').value='';
+$('#btnChange').onclick=()=>{$('#pdfAll').hidden=true;$('#btnOrg').hidden=true;$('#app').hidden=true;$('#drop').hidden=false;$('#btnChange').hidden=true;$('#prog').hidden=true;$('#progTxt').textContent='';$('#file').value='';
   $('#lastBox').hidden=false;$('#lastInfo').textContent=META.name||'';};
-$('#btnLast').onclick=()=>{$('#drop').hidden=true;$('#app').hidden=false;$('#btnChange').hidden=false;$('#pdfAll').hidden=false;};
+$('#btnLast').onclick=()=>{$('#drop').hidden=true;$('#app').hidden=false;$('#btnChange').hidden=false;$('#pdfAll').hidden=false;$('#btnOrg').hidden=false;};
 $('#btnBackup').onclick=downloadBackup;
 $('#btnRestore').onclick=()=>$('#restoreFile').click();
 $('#restoreFile').onchange=(e)=>{if(e.target.files[0])restoreBackup(e.target.files[0]);e.target.value='';};
-/* أحداث الإعدادات */
-$('#settings').addEventListener('input',(e)=>{if(e.target.id==='q'||e.target.type==='search'){readSettings();render();}});
+/* نافذة الأسئلة */
+$('#sLate').addEventListener('input',updateSetupEx);$('#sEnd').addEventListener('input',updateSetupEx);
+$('#setupOk').onclick=closeSetup;
+/* اللوحة الجانبية */
+$('#btnSettings').onclick=()=>openDrawer();
+$('#btnOrg').onclick=()=>openDrawer('org');
+$('#drClose').onclick=closeDrawer;$('#ov').onclick=closeDrawer;
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape'&&$('#drawer').classList.contains('open'))closeDrawer();});
+$('#q').addEventListener('input',()=>{readSettings();render();});
+$('#settings').addEventListener('input',(e)=>{
+  const id=e.target.id||'';
+  if(id.startsWith('org')){ORG={title:$('#orgTitle').value.trim(),name:$('#orgName').value.trim(),org:$('#orgOrg').value.trim()};saveOrg();}
+  if(id.startsWith('w'))readWeights();
+});
 $('#settings').addEventListener('change',(e)=>{
-  if(e.target.id==='q')return;
-  if(e.target.id==='tLate')lateTouched=true;
-  if(e.target.id==='tStart'&&!lateTouched)$('#tLate').value=$('#tStart').value;
-  readSettings();render();
+  const id=e.target.id||'';
+  if(id.startsWith('org'))return;
+  if(id==='dictTxt'||id==='yaTxt'||id==='yaOn'){
+    PERS.dict=$('#dictTxt').value;PERS.yaExc=$('#yaTxt').value;PERS.yaOn=$('#yaOn').checked;savePers();
+    if(DAYS.length){refixNames();render();}
+    return;
+  }
+  if(!DAYS.length)return;
+  readSettings();recalcDays();render();
 });
 $('#settings').addEventListener('click',(e)=>{
   const c=e.target.closest('[data-cat]');if(!c)return;
-  const k=c.dataset.cat;if(S.cats.has(k)){S.cats.delete(k);S.catsOff.add(k);}else{S.cats.add(k);S.catsOff.delete(k);}renderCats();render();
+  const k=c.dataset.cat;if(S.cats.has(k)){S.cats.delete(k);S.catsOff.add(k);}else{S.cats.add(k);S.catsOff.delete(k);}renderCats();recalcDays();render();
 });
 /* أحداث العرض */
 document.addEventListener('click',(e)=>{
@@ -889,9 +1207,11 @@ document.addEventListener('click',(e)=>{
   if(e.target.id==='pdfTab'){exportPdf('tab');return;}
   if(e.target.id==='daysAll'){DAYS.forEach(d=>d.manual=d.auto?undefined:true);render();return;}
   if(e.target.id==='daysAuto'){DAYS.forEach(d=>d.manual=undefined);render();return;}
+  const er=e.target.closest('[data-editreset]');
+  if(er){delete PERS.edits[er.dataset.editreset];savePers();recalcDays();render();return;}
   const nr=e.target.closest('[data-nmreset]');
   if(nr){const id=nr.dataset.nmreset;delete PERS.names[id];savePers();
-    const row=nr.closest('tr');row.querySelector('.nm').value=EMP.get(id).name;row.querySelector('.orig').hidden=true;return;}
+    const row=nr.closest('tr'),e0=EMP.get(id);row.querySelector('.nm').value=e0.name;row.querySelector('.orig').innerHTML=origHtml(e0);return;}
   if(e.target.id==='exNoPunch'){for(const x of EMP.values())if((EMPSTAT.get(x.id)||{punch:0}).punch===0)PERS.excluded[x.id]=true;savePers();recalcDays();render();return;}
   if(e.target.id==='incAll'){PERS.excluded={};savePers();recalcDays();render();return;}
   if(e.target.id==='rvNone'){document.querySelectorAll('#rvBody [data-rv]').forEach(c=>{if(c.closest('tr').hidden)return;if(+c.dataset.punch===0)c.checked=true;});updateRvCount();return;}
@@ -912,10 +1232,19 @@ document.addEventListener('change',(e)=>{
     $('#incCount').textContent=`المشمولون: ${[...EMP.values()].filter(x=>!PERS.excluded[x.id]).length} من ${EMP.size}`;
   }
   if(ds.nm){
-    const v=e.target.value.trim(),orig=EMP.get(ds.nm).name;
-    if(!v||v===orig){delete PERS.names[ds.nm];e.target.value=orig;}else PERS.names[ds.nm]=v;
+    const e0=EMP.get(ds.nm),v=e.target.value.trim();
+    if(!v||v===e0.name){delete PERS.names[ds.nm];e.target.value=e0.name;}else PERS.names[ds.nm]=v;
     savePers();
-    e.target.closest('tr').querySelector('.orig').hidden=!PERS.names[ds.nm];
+    e.target.closest('tr').querySelector('.orig').innerHTML=origHtml(e0);
+  }
+  if(ds.edit){
+    const k=ds.k,f=ds.edit,v=e.target.value;let sec=null;
+    if(v){const p=v.split(':').map(Number);sec=p[0]*3600+p[1]*60+(p[2]||0);}
+    const rec=REC.get(k);
+    const ed=PERS.edits[k]||(PERS.edits[k]={});
+    if(rec&&rec[f]===sec)delete ed[f];else ed[f]=sec;
+    if(!Object.keys(ed).length)delete PERS.edits[k];
+    savePers();recalcDays();render();
   }
   if(ds.rv)updateRvCount();
 });
@@ -937,7 +1266,7 @@ function exportCsv(key){
 function headHtml(title){
   const h=META.hdr||{};const n=new Date();
   const today=`${n.getFullYear()}/${pad(n.getMonth()+1)}/${pad(n.getDate())}`;
-  const sett=(S.mode==='fixed'?`وقت الدوام ${S.start} إلى ${S.end}`:'وقت الدوام مفتوح')+` — التأخر بعد ${S.late} — أيام الدوام المحتسبة ${AG.nDays} — الفئات: ${[...S.cats].join('، ')}`;
+  const sett=`التأخر بعد ${S.late} — الانصراف المبكر قبل ${S.end} — أيام الدوام المحتسبة ${AG.nDays} — الفئات: ${[...S.cats].join('، ')}`;
   return `<div class="ph"><div class="phr"><b>${esc(h.country||'')}</b><b>${esc(h.ministry||'')}</b><b>${esc(h.gov||'')}</b></div>
     <div class="phc"><img alt="" src="data:image/png;base64,${EMB_B64}"></div>
     <div class="phl">تاريخ الطباعة: ${today}</div></div>
@@ -1018,6 +1347,11 @@ function buildPrint(sections,title,withSectionTitles){
       else place(a.n.cloneNode(true));
     }
   }
+  if(ORG.name||ORG.org){
+    const sg=document.createElement('div');sg.className='sig';
+    sg.innerHTML=`<div class="sgb"><div>يعتمد</div><b>${esc(ORG.name)}</b><div>${esc([ORG.title,ORG.org].filter(Boolean).join(' '))}</div><div class="sgl">التوقيع</div></div>`;
+    place(sg);
+  }
   const pages=[...root.querySelectorAll('.pg')];
   const last=pages[pages.length-1];
   if(last&&!last.querySelector('.pgb').children.length&&pages.length>1){last.remove();pages.pop();}
@@ -1026,8 +1360,10 @@ function buildPrint(sections,title,withSectionTitles){
 }
 function exportPdf(scope){
   compute();
-  const keys=scope==='all'?['overview','early','stay','late','absent','unproc','reasons','more']:[S.tab];
-  const secs=keys.map(k=>{const el=document.createElement('div');el.innerHTML=VIEWS[k]();return {title:TABS.find(x=>x[0]===k)[1],el};});
+  const keys=scope==='all'?['dash','overview','ideal','early','stay','late','absent','unproc','miss','reasons','more']:[S.tab];
+  PRINTING=true;PRINT_ALL=scope==='all';let secs;
+  try{secs=keys.map(k=>{const el=document.createElement('div');el.innerHTML=VIEWS[k]();return {title:TABS.find(x=>x[0]===k)[1],el};});}
+  finally{PRINTING=false;PRINT_ALL=false;}
   const title=scope==='all'?'التقرير الكامل':secs[0].title;
   buildPrint(secs,title,scope==='all');
   const old=document.title;document.title=`تحليل الحضور والانصراف - ${title}`;
@@ -1038,6 +1374,7 @@ function exportPdf(scope){
 
 /* ============ بدء التشغيل: استعادة آخر جلسة ============ */
 (function boot(){
+  syncOrgUI();syncNamesUI();
   const sess=LS.get('att_sess');
   if(sess&&sess.settings)loadSettings(sess.settings);
   const last=LS.get('att_last');
@@ -1048,7 +1385,7 @@ function exportPdf(scope){
     }catch(err){console.error(err);}
   }
 })();
-window.__dbg={PERS:()=>PERS,EMPSTAT,recalcDays,buildPrint,exportPdf,headHtml,get ST(){return ST},get AG(){return AG},get DAYS(){return DAYS},S,start,build,compute};
+window.__dbg={PERS:()=>PERS,ORG:()=>ORG,EMPSTAT,recalcDays,buildPrint,exportPdf,headHtml,get ST(){return ST},get AG(){return AG},get DAYS(){return DAYS},get EMP(){return EMP},S,start,build,compute,idealList,fixNameWords,effRec,openSetup,openDrawer};
 </script>
 </body>
 </html>
