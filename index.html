@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تحليل حضور وانصراف الموظفين</title>
+<meta name="theme-color" content="#0f766e">
+<meta name="application-name" content="تحليل الحضور">
 <style>
 :root{
   --bg:#f3f5f7; --card:#fff; --ink:#1b2430; --mut:#64707e; --line:#e2e7ec;
@@ -194,6 +196,7 @@ input.tm.ed{background:#fff7d6;border-color:#d9a400}
   #printRoot{position:static;left:auto;width:auto}
 }
 
+@media (display-mode:standalone){html,body{overscroll-behavior:none}.btn,.tab,.chip{-webkit-user-select:none;user-select:none}}
 </style>
 </head>
 <body>
@@ -202,6 +205,7 @@ input.tm.ed{background:#fff7d6;border-color:#d9a400}
   <div class="sp"></div>
   <button class="btn" id="pdfAll" hidden>تصدير PDF — كل التبويبات</button>
   <button class="btn ghost" id="btnOrg" hidden>تعديل بياناتي ✎</button>
+  <button class="btn" id="btnInstall" hidden>تثبيت كتطبيق ⬇</button>
   <button class="btn ghost" id="btnBackup">حفظ نسخة احتياطية</button>
   <button class="btn ghost" id="btnRestore">استعادة نسخة</button>
   <input type="file" id="restoreFile" accept=".json,application/json" hidden>
@@ -226,7 +230,7 @@ input.tm.ed{background:#fff7d6;border-color:#d9a400}
     <div id="view"></div>
   </div>
 </div>
-<footer>برمجة وتطوير — محمد سالم البوسعدي — أخصائي أنظمة مدرسية</footer>
+<footer>برمجة وتطوير — محمد سالم البوسعيدي — أخصائي أنظمة مدرسية</footer>
 
 <div id="ov" hidden></div>
 <aside id="drawer" aria-hidden="true">
@@ -1355,7 +1359,7 @@ function buildPrint(sections,title,withSectionTitles){
   const pages=[...root.querySelectorAll('.pg')];
   const last=pages[pages.length-1];
   if(last&&!last.querySelector('.pgb').children.length&&pages.length>1){last.remove();pages.pop();}
-  pages.forEach((pg,k)=>{pg.querySelector('.pgf').innerHTML=`<span>صفحة ${k+1} من ${pages.length}</span><span>برمجة وتطوير — محمد سالم البوسعدي — أخصائي أنظمة مدرسية</span>`;});
+  pages.forEach((pg,k)=>{pg.querySelector('.pgf').innerHTML=`<span>صفحة ${k+1} من ${pages.length}</span><span>برمجة وتطوير — محمد سالم البوسعيدي — أخصائي أنظمة مدرسية</span>`;});
   return pages.length;
 }
 function exportPdf(scope){
@@ -1384,6 +1388,17 @@ function exportPdf(scope){
       saveStatus(true);
     }catch(err){console.error(err);}
   }
+})();
+/* ============ تطبيق ويب قابل للتثبيت (يعمل فقط عند التشغيل من رابط https) ============ */
+(function pwa(){
+  if(!/^https?:$/.test(location.protocol))return;
+  const mk=(rel,href)=>{const l=document.createElement('link');l.rel=rel;l.href=href;document.head.appendChild(l);};
+  mk('manifest','manifest.webmanifest');mk('icon','icons/icon-192.png');
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+  const b=$('#btnInstall');let dp=null;
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;b.hidden=false;});
+  b.onclick=async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice;}catch(_){}dp=null;b.hidden=true;};
+  window.addEventListener('appinstalled',()=>{b.hidden=true;});
 })();
 window.__dbg={PERS:()=>PERS,ORG:()=>ORG,EMPSTAT,recalcDays,buildPrint,exportPdf,headHtml,get ST(){return ST},get AG(){return AG},get DAYS(){return DAYS},get EMP(){return EMP},S,start,build,compute,idealList,fixNameWords,effRec,openSetup,openDrawer};
 </script>
